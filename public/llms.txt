@@ -1,0 +1,22 @@
+# PitchKast — Founder Identity, Beyond the Feed
+
+> PitchKast translates founder conviction, LinkedIn authority, and category thesis into strategic positioning, content engines, and bespoke scroll-driven 3D digital destinations.
+
+## Key Facts
+- **Founder**: Soham Goel (https://www.linkedin.com/in/sohamgoelsg/)
+- **Website Developed By**: Shah Tishy
+- **Contact**: hello@pitchkast.com
+- **Track Record**:
+  - 90+ Founder & Brand Projects
+  - 10M+ Organic Impressions
+  - 100+ Qualified Inbound Leads
+
+## Core Capabilities
+1. **Strategic Positioning**: Category framing, founder point of view, and narrative architecture (Origin, Problem, Belief, Work, Vision).
+2. **LinkedIn Content Engine**: High-conviction executive writing and founder-led organic distribution.
+3. **Bespoke 3D Digital Flagships**: Interactive, scroll-driven WebGL/React Three Fiber destinations that turn transient social attention into permanent authority.
+
+## Experience Formats
+- **Founder Profile**: Personal flagship built for executive hires, press, and category authority.
+- **Startup Story**: Narrative-driven product and category launch site.
+- **Investor-Facing Narrative**: High-conviction destination engineered for fundraising and enterprise deal flow.
